@@ -1,0 +1,12 @@
+Series,Month,Residual
+Medical Demand,2020-02-01,261.2
+Accident,2020-02-01,114.2
+Accident,2023-12-01,101.4
+Accident,2024-02-01,105.7
+Cardiac Arrest,2018-06-01,78.1
+Cardiac Arrest,2020-08-01,-77.4
+Cardiac Arrest,2023-11-01,75.3
+Fire,2019-11-01,-63.2
+Fire,2023-05-01,52.4
+Fire,2024-08-01,-61.4
+Other,2020-12-01,-67.0

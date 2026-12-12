@@ -1,0 +1,16 @@
+Series,Model,MAE,RMSE,MAPE_%
+Medical Demand,Seasonal Naive,80.83,106.81,1.22
+Medical Demand,ETS,73.91,101.05,1.12
+Medical Demand,SARIMA,77.67,101.88,1.18
+Accident,Seasonal Naive,45.67,59.43,2.11
+Accident,ETS,31.15,42.42,1.44
+Accident,SARIMA,32.12,46.61,1.49
+Cardiac Arrest,Seasonal Naive,27.5,35.79,3.18
+Cardiac Arrest,ETS,24.46,27.16,2.81
+Cardiac Arrest,SARIMA,25.57,29.48,2.94
+Fire,Seasonal Naive,24.0,28.25,5.32
+Fire,ETS,14.64,18.46,3.22
+Fire,SARIMA,21.12,26.91,4.63
+Other,Seasonal Naive,30.25,34.92,3.45
+Other,ETS,23.14,27.95,2.65
+Other,SARIMA,22.24,26.84,2.54

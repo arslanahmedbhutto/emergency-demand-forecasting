@@ -1,0 +1,6 @@
+Series,ADF,p_value,lags,stationary_5pct
+Medical Demand,-0.761,0.8304,11,False
+Accident,-2.061,0.2604,11,False
+Cardiac Arrest,-10.141,0.0,0,True
+Fire,-9.295,0.0,0,True
+Other,-4.232,0.0006,5,True

@@ -1,0 +1,6 @@
+Series,Model,MAE,RMSE,MAPE_%
+Accident,ETS,31.15,42.42,1.44
+Cardiac Arrest,ETS,24.46,27.16,2.81
+Fire,ETS,14.64,18.46,3.22
+Medical Demand,ETS,73.91,101.05,1.12
+Other,SARIMA,22.24,26.84,2.54
